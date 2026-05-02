@@ -1,0 +1,91 @@
+.video-modal {
+  background: var(--bg-modal);
+  border-radius: 12px;
+  width: min(900px, 92vw);
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  animation: scaleIn 0.25s ease;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.8);
+}
+
+.video-modal__close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 10;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+  backdrop-filter: blur(4px);
+}
+
+.video-modal__close:hover {
+  background: rgba(0,0,0,0.9);
+}
+
+.video-modal__player {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border-radius: 12px 12px 0 0;
+  overflow: hidden;
+  background: #000;
+}
+
+.video-modal__player iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.video-modal__info {
+  padding: 24px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.video-modal__title {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.video-modal__meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+.video-modal__yt-link {
+  color: var(--netflix-red);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  margin-left: auto;
+  transition: color 0.15s;
+}
+
+.video-modal__yt-link:hover {
+  color: var(--netflix-red-hover);
+}
+
+.video-modal__description {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.video-modal__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

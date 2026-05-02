@@ -1,0 +1,70 @@
+.row {
+  padding: 0 4%;
+  margin-bottom: 3vw;
+  position: relative;
+}
+
+.row__title {
+  font-size: 1.4vw;
+  font-weight: 700;
+  color: #e5e5e5;
+  margin-bottom: 0.5em;
+  letter-spacing: -0.3px;
+  transition: color 0.15s;
+}
+
+.row:hover .row__title { color: #fff; }
+
+/* ── outer wrapper: arrows + viewport side-by-side ── */
+.row__outer {
+  position: relative;
+  /* clip horizontally, but allow ~110px below for the compact hover panel */
+  clip-path: inset(0 0 -110px 0);
+}
+
+/* ── scrollable viewport ── */
+.row__viewport {
+  overflow: visible;   /* don't clip — parent clip-path handles it */
+  width: 100%;
+}
+
+/* ── the actual track (transform-driven) ── */
+.row__track {
+  display: flex;
+  gap: 0.4vw;
+  transition: transform 0.45s cubic-bezier(0.77, 0, 0.175, 1);
+  will-change: transform;
+  /* Space for the hover panel — matches clip-path allowance above */
+  padding-bottom: 110px;
+  margin-bottom: -110px;
+}
+
+/* ── arrow buttons ── */
+.row__arrow {
+  position: absolute;
+  top: 0;
+  bottom: 110px;
+  width: 4%;
+  min-width: 36px;
+  z-index: 30;
+  background: rgba(20,20,20,0.5);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s, background 0.15s;
+  cursor: pointer;
+  border: none;
+}
+
+.row__outer:hover .row__arrow { opacity: 1; }
+
+.row__arrow:hover { background: rgba(20,20,20,0.9); }
+
+.row__arrow--left  { left: -4%; border-radius: 0 4px 4px 0; }
+.row__arrow--right { right: -4%; border-radius: 4px 0 0 4px; }
+
+@media (max-width: 768px) {
+  .row__title { font-size: 16px; }
+}

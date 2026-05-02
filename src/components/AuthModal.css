@@ -1,0 +1,86 @@
+.auth-modal {
+  background: #141414;
+  border-radius: 8px;
+  width: min(450px, 92vw);
+  padding: 48px 40px 36px;
+  position: relative;
+  animation: scaleIn 0.2s ease;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.85);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.auth-modal__close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 0.15s;
+  cursor: pointer;
+  border: none;
+}
+
+.auth-modal__close:hover { color: #fff; }
+
+.auth-modal__logo {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: -1px;
+  margin-bottom: 24px;
+}
+
+.auth-modal__title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.auth-modal__sub {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.auth-modal__btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  transition: filter 0.15s, transform 0.1s;
+  margin-bottom: 12px;
+  font-family: inherit;
+}
+
+.auth-modal__btn:hover {
+  filter: brightness(1.1);
+  transform: scale(1.01);
+}
+
+.auth-modal__btn--github {
+  background: #24292f;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.auth-modal__terms {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 8px;
+  line-height: 1.5;
+}
